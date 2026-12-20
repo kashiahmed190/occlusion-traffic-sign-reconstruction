@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_B_Mask_UNet",
+  "arch": "unet",
+  "in_ch": 5,
+  "best_val_loss": 0.00560130424872469,
+  "best_epoch": 60,
+  "epochs_completed": 60,
+  "duration_seconds": 7975.684565782547,
+  "parameters": 31038915
+}

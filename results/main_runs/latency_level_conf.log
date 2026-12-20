@@ -1,0 +1,19 @@
+Device : cuda
+detector: yolo (yolo_runs_v2/sign_detector_clean_v2/weights/best.pt) | OccDet-Net threshold 0.5 | reconstruction: Model_E_Advanced_UNet (epoch 57)
+
+LATENCY (NVIDIA A100 80GB PCIe MIG 3g.40gb, 200 occluded photos, config ('level_conf', 0.1, 0.6))
+photos with >=1 proposal: 185, with >=1 reconstructed crop: 73
+
+MODEL SPEED, fixed batches (warm GPU, mean / median / p95 ms)
+  batch1   OccDet-Net   3.97 /   3.96 /   4.03   Model E   7.17 /   7.17 /   7.19
+  batch4   OccDet-Net  11.09 /  10.99 /  11.20   Model E  25.09 /  25.05 /  25.35
+  batch16  OccDet-Net  42.69 /  42.68 /  42.71   Model E  92.77 /  92.77 /  92.81
+
+REAL PHOTOS, stage time over the photos where the stage ran (mean / median / p95 ms), and mean over ALL photos
+  1_detect_first_pass      n=200    23.13 /    7.46 /   10.41   all-photo mean   23.13
+  2_occlusion_detection    n=200    20.05 /    6.24 /   17.59   all-photo mean   20.05
+  3_reconstruction         n=200     4.39 /    0.02 /   21.01   all-photo mean    4.39
+  4_paste_back             n=73      1.63 /    1.19 /    3.55   all-photo mean    0.59
+  5_detect_second_pass     n=73      6.85 /    6.34 /   10.13   all-photo mean    2.50
+  total                    n=200    50.67 /   15.17 /   67.46   all-photo mean   50.67
+  proposals per photo 3.36, triggered 0.59

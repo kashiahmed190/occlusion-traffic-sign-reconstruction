@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_G_ViT_Inpainter",
+  "arch": "vit",
+  "in_ch": 5,
+  "best_val_loss": 0.024829858065954162,
+  "best_epoch": 60,
+  "epochs_completed": 60,
+  "duration_seconds": 25494.66325187683,
+  "parameters": 11533440
+}

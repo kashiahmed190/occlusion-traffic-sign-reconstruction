@@ -1,0 +1,27 @@
+nohup: ignoring input
+building datasets
+  4944 crops from 4912 photo records
+  736 crops from 704 photo records
+generator parameters: 50,975,875 in 533 tensors
+[check] output scale 1; loss 0.1301; parameters receiving gradient: 533/533
+epoch  0 | val PSNR inside occluder (pretrained LaMa) 13.977 dB
+epoch  1 | train loss 0.1188 (hole L1 0.1186) | val PSNR inside occluder 14.997 dB | 2.6 min
+   saved best
+epoch  2 | train loss 0.1050 (hole L1 0.1048) | val PSNR inside occluder 15.399 dB | 5.2 min
+   saved best
+epoch  3 | train loss 0.0990 (hole L1 0.0987) | val PSNR inside occluder 15.735 dB | 7.7 min
+   saved best
+epoch  4 | train loss 0.0955 (hole L1 0.0953) | val PSNR inside occluder 15.868 dB | 10.3 min
+   saved best
+epoch  5 | train loss 0.0933 (hole L1 0.0930) | val PSNR inside occluder 15.975 dB | 12.9 min
+   saved best
+epoch  6 | train loss 0.0921 (hole L1 0.0919) | val PSNR inside occluder 16.017 dB | 15.4 min
+   saved best
+epoch  7 | train loss 0.0913 (hole L1 0.0911) | val PSNR inside occluder 16.042 dB | 17.9 min
+   saved best
+epoch  8 | train loss 0.0906 (hole L1 0.0904) | val PSNR inside occluder 16.053 dB | 20.5 min
+   saved best
+epoch  9 | train loss 0.0906 (hole L1 0.0903) | val PSNR inside occluder 16.059 dB | 23.1 min
+   saved best
+epoch 10 | train loss 0.0905 (hole L1 0.0902) | val PSNR inside occluder 16.059 dB | 25.7 min
+done. best validation PSNR inside occluder 16.059 dB (pretrained 13.977); weights in lama_ft/

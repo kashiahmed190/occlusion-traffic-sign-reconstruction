@@ -1,0 +1,15 @@
+date: 2026-12-20T14:26:36+0000
+host: gpu08.vc-main
+NVIDIA A100 80GB PCIe
+f490867caa2cbc8609da0bfce82ddc76  full_pipeline.py
+09e4bc7d16fe6177b3cc6972e8b51d05  pipeline_utils.py
+49ea3dff156bde593e99260d607db9f2  occlusion_detector.py
+551338a914c5ba33e8afce7fb1fad46b  evaluate_test_v2.py
+6669efe1d84fb6db2b22ee099bde5924  train_all_models_v2.py
+028f9816f0b5a1decfbb85eb114161af  make_level_table.py
+ffcc14db9bf27acd18e675ab3f516666  occ_detector_v2/best_occdet.pth
+4ebfd4183bd350d66aba01035eea2e2a  model_E_advanced_unet_v2/best_model_E.pth
+f5af8de85c4aed300695d0ca035b4761  model_E_advanced_unet_v2/final_model_E.pth
+9787e9af272fdfbc38ecab58cdaa3431  yolo_runs_v2/sign_detector_clean_v2/weights/best.pt
+826dcc44d8a5919194e68e27c1af358b  yolo_runs_v2/sign_detector_v2/weights/best.pt
+torch 2.5.1 ultralytics 8.4.237

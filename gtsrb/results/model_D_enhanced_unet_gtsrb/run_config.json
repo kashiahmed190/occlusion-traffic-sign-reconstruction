@@ -1,0 +1,19 @@
+{
+  "model": "Model_D_Enhanced_UNet",
+  "manifest": "occ_gtsrb/manifest_crops.json",
+  "manifest_sha1": "c0121c2968ca54487d435f69f3dafa7f03adbcd4",
+  "n_train": 45960,
+  "n_val": 6320,
+  "bbox_mode": "dilated",
+  "seed": 42,
+  "batch_size": 8,
+  "epochs": 60,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "early_stop": 12,
+  "aug_hflip": 0.5,
+  "aug_vflip": 0.2,
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA A100 80GB PCIe MIG 3g.40gb"
+}

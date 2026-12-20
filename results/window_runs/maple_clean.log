@@ -1,0 +1,49 @@
+Device : cuda
+reconstruction: Model_E_Advanced_UNet epoch 58 (model_E_advanced_unet_fol)
+OccDet-Net occ_detector_C1/best_occdet.pth (thr 0.45)
+  10/175 photos (120s)
+  20/175 photos (153s)
+  30/175 photos (184s)
+  40/175 photos (210s)
+  50/175 photos (245s)
+  60/175 photos (275s)
+  70/175 photos (301s)
+  80/175 photos (328s)
+  90/175 photos (356s)
+  100/175 photos (384s)
+  110/175 photos (414s)
+  120/175 photos (439s)
+  130/175 photos (469s)
+  140/175 photos (496s)
+  150/175 photos (525s)
+  160/175 photos (555s)
+  170/175 photos (582s)
+
+ORACLE FOLIAGE-FIRST on test photos (175), IoU 0.5, class must match, conf >= 0.25
+condition                  precision                  recall                      F1
+clean            0.953 [0.921,0.981]     0.944 [0.914,0.973]     0.948 [0.926,0.970]
+never            0.750 [0.671,0.826]     0.253 [0.236,0.270]     0.378 [0.356,0.400]
+gtbox            0.790 [0.747,0.830]     0.603 [0.561,0.649]     0.684 [0.651,0.717]
+tiles            0.798 [0.749,0.844]     0.524 [0.493,0.557]     0.632 [0.603,0.660]
+tiles_pred       0.773 [0.721,0.824]     0.425 [0.392,0.458]     0.548 [0.516,0.581]
+comp_pred        0.760 [0.710,0.810]     0.452 [0.422,0.484]     0.567 [0.537,0.597]
+clean_tiles_pred     0.953 [0.922,0.981]     0.944 [0.913,0.972]     0.948 [0.927,0.969]
+clean_comp_pred     0.953 [0.921,0.982]     0.944 [0.913,0.973]     0.948 [0.926,0.969]
+
+PAIRED DIFFERENCE vs 'never' (clean_* rows: vs the untouched clean photo; should be ~0)
+  gtbox    recall +0.350 [+0.312,+0.390]   precision +0.040 [-0.007,+0.082]   F1 +0.306 [+0.279,+0.332]
+  tiles    recall +0.271 [+0.245,+0.298]   precision +0.048 [+0.007,+0.084]   F1 +0.255 [+0.231,+0.277]
+  tiles_pred recall +0.172 [+0.149,+0.197]   precision +0.023 [-0.012,+0.055]   F1 +0.170 [+0.147,+0.193]
+  comp_pred recall +0.200 [+0.175,+0.223]   precision +0.010 [-0.027,+0.044]   F1 +0.189 [+0.167,+0.210]
+  clean_tiles_pred  (minus clean) recall +0.000 [+0.000,+0.000]   precision +0.000 [+0.000,+0.000]   F1 +0.000 [+0.000,+0.000]
+  clean_comp_pred  (minus clean) recall +0.000 [+0.000,+0.000]   precision +0.000 [+0.000,+0.000]   F1 +0.000 [+0.000,+0.000]
+
+RECALL per level           10%     20%     30%     40%     50%     60%     70%     80%
+never                  0.863   0.722   0.291   0.090   0.030   0.017   0.004   0.004
+gtbox                  0.893   0.833   0.731   0.684   0.615   0.526   0.372   0.171
+tiles                  0.915   0.889   0.769   0.650   0.470   0.308   0.124   0.068
+tiles_pred             0.880   0.795   0.632   0.526   0.338   0.145   0.056   0.026
+comp_pred              0.897   0.838   0.701   0.538   0.333   0.188   0.073   0.051
+
+windows repaired per photo and level: {'gtbox': 0.9828571428571429, 'tiles': 9.353571428571428, 'tiles_pred': 5.392857142857143, 'comp_pred': 1.4192857142857143}
+saved to window_runs/maple_clean/

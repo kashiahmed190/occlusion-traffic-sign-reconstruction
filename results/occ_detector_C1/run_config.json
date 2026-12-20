@@ -1,0 +1,24 @@
+{
+  "cmd": "train",
+  "data_root": "occ_dataset",
+  "manifest": null,
+  "bs": 16,
+  "workers": 4,
+  "limit": 0,
+  "out": "occ_detector_C1",
+  "epochs": 100,
+  "lr": 0.0003,
+  "patience": 15,
+  "width": 32,
+  "seed": 42,
+  "styles": [
+    "needle",
+    "grass"
+  ],
+  "paint_p": 0.5,
+  "recolour_p": 0.5,
+  "recon_w": 0.5,
+  "cls_w": 0.2,
+  "manifest_sha1": "12e406cc669a054b1ee7f757d576d5d1659bc778",
+  "torch": "2.5.1"
+}

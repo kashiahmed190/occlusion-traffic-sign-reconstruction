@@ -1,0 +1,95 @@
+{
+  "config": [
+    "always",
+    0.0,
+    1.0
+  ],
+  "n_photos": 200,
+  "device": "NVIDIA A100 80GB PCIe MIG 3g.40gb",
+  "mean_proposals": 3.365,
+  "mean_triggered": 1.445,
+  "photos_with_proposals": 185,
+  "photos_reconstructed": 139,
+  "micro_ms(mean,median,p95)": {
+    "batch1": {
+      "occdet_net_ms": [
+        4.536229223012924,
+        4.53341007232666,
+        4.589312523603439
+      ],
+      "model_E_ms": [
+        7.220283150672913,
+        7.204264402389526,
+        7.222842425107956
+      ]
+    },
+    "batch4": {
+      "occdet_net_ms": [
+        11.094819456338882,
+        11.023059487342834,
+        11.220260709524155
+      ],
+      "model_E_ms": [
+        25.092561691999435,
+        25.067545473575592,
+        25.191929936408997
+      ]
+    },
+    "batch16": {
+      "occdet_net_ms": [
+        42.723814845085144,
+        42.71320253610611,
+        42.76486858725548
+      ],
+      "model_E_ms": [
+        92.72620484232903,
+        92.71836280822754,
+        92.82737225294113
+      ]
+    }
+  },
+  "stages_ms": {
+    "1_detect_first_pass": {
+      "n_photos_ran": 200,
+      "mean_when_ran": 20.549887269735336,
+      "median_when_ran": 5.5108144879341125,
+      "p95_when_ran": 10.194262862205504,
+      "mean_all_photos": 20.549887269735336
+    },
+    "2_occlusion_detection": {
+      "n_photos_ran": 200,
+      "mean_when_ran": 19.941495582461357,
+      "median_when_ran": 5.996927618980408,
+      "p95_when_ran": 17.571540176868428,
+      "mean_all_photos": 19.941495582461357
+    },
+    "3_reconstruction": {
+      "n_photos_ran": 200,
+      "mean_when_ran": 10.411255806684494,
+      "median_when_ran": 7.741644978523254,
+      "p95_when_ran": 29.43662032485003,
+      "mean_all_photos": 10.411255806684494
+    },
+    "4_paste_back": {
+      "n_photos_ran": 139,
+      "mean_when_ran": 1.793380799911005,
+      "median_when_ran": 1.2779980897903442,
+      "p95_when_ran": 4.6357572078704825,
+      "mean_all_photos": 1.2463996559381485
+    },
+    "5_detect_second_pass": {
+      "n_photos_ran": 139,
+      "mean_when_ran": 6.218913004552718,
+      "median_when_ran": 5.483999848365784,
+      "p95_when_ran": 9.944669902324677,
+      "mean_all_photos": 4.322144538164139
+    },
+    "total": {
+      "n_photos_ran": 200,
+      "mean_when_ran": 56.471182852983475,
+      "median_when_ran": 26.30990743637085,
+      "p95_when_ran": 80.95277249813061,
+      "mean_all_photos": 56.471182852983475
+    }
+  }
+}

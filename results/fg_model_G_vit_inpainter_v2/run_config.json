@@ -1,0 +1,19 @@
+{
+  "model": "Model_G_ViT_Inpainter",
+  "manifest": "occ_dataset/manifest_crops.json",
+  "manifest_sha1": "12e406cc669a054b1ee7f757d576d5d1659bc778",
+  "n_train": 4792,
+  "n_val": 696,
+  "bbox_mode": "dilated",
+  "seed": 42,
+  "batch_size": 8,
+  "epochs": 60,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "early_stop": 12,
+  "aug_hflip": 0.5,
+  "aug_vflip": 0.2,
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA L40S"
+}

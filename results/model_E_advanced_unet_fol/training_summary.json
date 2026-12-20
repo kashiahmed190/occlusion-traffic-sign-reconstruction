@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_E_Advanced_UNet",
+  "arch": "advanced",
+  "in_ch": 5,
+  "best_val_loss": 0.04381980166781223,
+  "best_epoch": 58,
+  "epochs_completed": 60,
+  "duration_seconds": 23210.340802192688,
+  "parameters": 38732654
+}

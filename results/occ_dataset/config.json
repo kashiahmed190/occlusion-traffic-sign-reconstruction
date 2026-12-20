@@ -1,0 +1,25 @@
+{
+ "photos": "d",
+ "xml": "e",
+ "asset": "occluder_rgba.png",
+ "out": "occ_dataset",
+ "levels": [
+  10,
+  20,
+  30,
+  40,
+  50,
+  60,
+  70,
+  80
+ ],
+ "tol": 2.0,
+ "seed": 2026,
+ "alpha_thr": 0.5,
+ "max_trials": 300,
+ "window_margin": 0.0,
+ "crop_size": 256,
+ "crop_margin": 0.0,
+ "min_crop_side": 32,
+ "asset_sha1": "ec02146d5fc80d14b524c41bbfaf22af0e6ccc6a"
+}

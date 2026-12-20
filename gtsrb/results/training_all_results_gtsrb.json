@@ -1,0 +1,14 @@
+[
+  {
+    "model": "Model_F_PartialConv_UNet",
+    "best_val": 0.3560952096423016,
+    "best_epoch": 60,
+    "save_dir": "fg_model_F_partialconv_unet_gtsrb"
+  },
+  {
+    "model": "Model_G_ViT_Inpainter",
+    "best_val": 0.024829858065954162,
+    "best_epoch": 60,
+    "save_dir": "fg_model_G_vit_inpainter_gtsrb"
+  }
+]

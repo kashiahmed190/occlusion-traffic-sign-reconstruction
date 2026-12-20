@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+weights/
+checkpoints*/
+runs/

@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_A_Base_UNet",
+  "arch": "unet",
+  "in_ch": 3,
+  "best_val_loss": 0.004343458505670092,
+  "best_epoch": 57,
+  "epochs_completed": 60,
+  "duration_seconds": 32274.459202528,
+  "parameters": 31037763
+}

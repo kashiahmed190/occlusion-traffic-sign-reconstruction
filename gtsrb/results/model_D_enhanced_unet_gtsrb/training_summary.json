@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_D_Enhanced_UNet",
+  "arch": "unet",
+  "in_ch": 5,
+  "best_val_loss": 0.03362947094336718,
+  "best_epoch": 57,
+  "epochs_completed": 60,
+  "duration_seconds": 34082.30571055412,
+  "parameters": 31038915
+}

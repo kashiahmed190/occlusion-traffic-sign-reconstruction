@@ -1,0 +1,43 @@
+Device : cuda
+detector: yolo (yolo_runs_v2/sign_detector_v2/weights/best.pt) | OccDet-Net threshold 0.5 | reconstruction: Model_E_Advanced_UNet (epoch 57)
+split test: 175 photos | configurations: ['never', 'always', 'level@0.1', 'level_conf@0.1/0.6'] | conf_accept 0.25
+  10/175 photos  (19s)
+  20/175 photos  (27s)
+  30/175 photos  (35s)
+  40/175 photos  (37s)
+  50/175 photos  (41s)
+  60/175 photos  (43s)
+  70/175 photos  (46s)
+  80/175 photos  (48s)
+  90/175 photos  (51s)
+  100/175 photos  (54s)
+  110/175 photos  (57s)
+  120/175 photos  (59s)
+  130/175 photos  (62s)
+  140/175 photos  (64s)
+  150/175 photos  (67s)
+  160/175 photos  (69s)
+  170/175 photos  (71s)
+
+DETECTION on test photos (IoU 0.5, class must match, confidence >= 0.25); levels 10-80 pooled
+condition                          precision                recall                    F1  trigger rate
+------------------------------------------------------------------------------------------------------
+clean                    0.952 [0.920,0.981]   0.923 [0.879,0.960]   0.937 [0.908,0.963]          0.00
+never                    0.935 [0.902,0.964]   0.971 [0.946,0.991]   0.953 [0.929,0.974]          0.00
+always                   0.928 [0.893,0.958]   0.972 [0.948,0.992]   0.949 [0.927,0.970]          0.71
+level@0.1                0.928 [0.896,0.957]   0.972 [0.948,0.992]   0.949 [0.926,0.970]          0.65
+level_conf@0.1/0.6       0.935 [0.901,0.965]   0.971 [0.948,0.990]   0.953 [0.929,0.973]          0.01
+
+PAIRED DIFFERENCE vs 'never' (reconstruction minus no reconstruction; CI excluding 0 = reliable)
+  always                 recall +0.001 [-0.001,+0.003]   precision -0.007 [-0.012,-0.002]   F1 -0.003 [-0.006,-0.000]
+  level@0.1              recall +0.001 [-0.001,+0.003]   precision -0.007 [-0.012,-0.002]   F1 -0.003 [-0.006,-0.001]
+  level_conf@0.1/0.6     recall +0.000 [+0.000,+0.000]   precision +0.000 [+0.000,+0.000]   F1 +0.000 [+0.000,+0.000]
+
+RECALL per occlusion level
+condition                   10%      20%      30%      40%      50%      60%      70%      80%
+never                     0.966    0.979    0.970    0.979    0.974    0.974    0.974    0.953
+always                    0.966    0.979    0.970    0.979    0.974    0.974    0.974    0.957
+level@0.1                 0.966    0.979    0.970    0.979    0.974    0.974    0.974    0.957
+level_conf@0.1/0.6        0.966    0.979    0.970    0.979    0.974    0.974    0.974    0.953
+
+saved to main_runs/test_occ_f0.05/ (summary_test.json, per_record_test.csv)

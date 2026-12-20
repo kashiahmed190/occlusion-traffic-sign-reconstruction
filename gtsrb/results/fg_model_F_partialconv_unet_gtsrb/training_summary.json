@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_F_PartialConv_UNet",
+  "arch": "pconv",
+  "in_ch": 5,
+  "best_val_loss": 0.3560952096423016,
+  "best_epoch": 60,
+  "epochs_completed": 60,
+  "duration_seconds": 26064.68564248085,
+  "parameters": 11120259
+}

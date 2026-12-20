@@ -1,0 +1,10 @@
+{
+  "model_name": "Model_C_ROI_UNet",
+  "arch": "unet",
+  "in_ch": 5,
+  "best_val_loss": 0.004954206250104839,
+  "best_epoch": 59,
+  "epochs_completed": 60,
+  "duration_seconds": 12168.142756700516,
+  "parameters": 31038915
+}
