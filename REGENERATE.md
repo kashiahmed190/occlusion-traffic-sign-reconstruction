@@ -15,11 +15,11 @@ Every table in the paper comes from files under `results/`. Run on a GPU node; p
 | Main detection and latency tables | `bash scripts/run_main_pipeline.sh` | `main_runs/` |
 | Window / tile variants | `bash scripts/run_window_experiments.sh` | `window_runs/` |
 | Foliage extension | `src/make_foliage_testset.py`, `src/train_modelE_foliage.py`, `src/train_occdet_robust.py` (`--help`) | `model_E_advanced_unet_fol/`, `occ_detector_C1/` |
-| GTSRB | `bash g
-| Qualitative figure | `
+| GTSRB | `bash gtsrb/gtsrb_experiment.sh` (the commands are inside, commented) | `gtsrb/results/` |
+| Qualitative figure | `python src/make_contact_sheet.py --help` | PNG |
 
-## Known ca
-- Sev
-- Th
-- `gt
-- Late
+## Known caveats
+- Seven window settings were scored on the test images while an earlier window run was being reproduced. The reported window numbers come from one fixed setting (`scripts/run_window_experiments.sh`).
+- The LaMa learning rate 5e-5 was evaluated on the test set before its validation score was checked (disclosed in the paper).
+- `gtsrb/code/train_all_models_v2.py` equals `src/train_all_models_v2.py`. Both have the optional `--one-level-per-image` and `--resume` flags, which are off by default and were not used.
+- Latency was measured on an A100 80GB MIG 3g.40gb slice. Other GPUs give different values.
