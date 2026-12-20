@@ -1,5 +1,7 @@
 # Regenerating the paper's numbers
 
+Exact commands: see `COMMANDS.md`. The table below gives the entry point of each step.
+
 Every table in the paper comes from files under `results/`. Run on a GPU node; paths are relative to the folder holding the data.
 
 | Paper item | Command | Output |
